@@ -1,0 +1,146 @@
+html{
+  scroll-behavior: smooth;
+}
+
+body{
+  margin:0;
+  font-family: Arial;
+}
+
+/* NAVBAR */
+nav{
+  position:sticky;
+  top:0;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px;
+  background:#222;
+  color:white;
+}
+
+nav ul{
+  display:flex;
+  list-style:none;
+}
+
+nav ul li{
+  margin:0 10px;
+}
+
+nav a{
+  color:white;
+  text-decoration:none;
+}
+
+/* HOME SECTION (BACKGROUND IMAGE) */
+#home{
+  height:100vh;
+
+  background:
+    linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url("images/bg.jpg");
+
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  color:white;
+}
+
+/* HOME CONTENT */
+.home-content h1{
+  font-size:45px;
+}
+
+.home-content p{
+  font-size:18px;
+  margin:10px 0;
+}
+
+/* BUTTON */
+button{
+  padding:12px 25px;
+  background:orange;
+  border:none;
+  color:white;
+  border-radius:5px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+button:hover{
+  background:darkorange;
+  transform:scale(1.1);
+}
+
+/* GENERAL SECTION */
+section{
+  padding:50px;
+  text-align:center;
+}
+
+/* ABOUT (GLASS EFFECT) */
+.about-box{
+  background: rgba(255,255,255,0.2);
+  padding:25px;
+  margin:auto;
+  width:60%;
+  border-radius:15px;
+  backdrop-filter: blur(10px);
+  color:black;
+}
+
+/* SERVICES */
+.services-container{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  flex-wrap:wrap;
+}
+
+.service-card{
+  background:white;
+  padding:20px;
+  width:250px;
+  border-radius:10px;
+  text-align:center;
+  box-shadow:0 0 10px rgba(0,0,0,0.2);
+  transition:0.3s;
+}
+
+.service-card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 0 20px rgba(0,0,0,0.4);
+}
+
+/* CONTACT */
+.contact-card{
+  background:white;
+  padding:25px;
+  width:300px;
+  margin:auto;
+  border-radius:10px;
+  text-align:center;
+  box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+.contact-card button{
+  margin-top:10px;
+}
+
+/* RESPONSIVE DESIGN */
+@media(max-width:768px){
+  .services-container{
+    flex-direction:column;
+    align-items:center;
+  }
+
+  .about-box{
+    width:90%;
+  }
+}
